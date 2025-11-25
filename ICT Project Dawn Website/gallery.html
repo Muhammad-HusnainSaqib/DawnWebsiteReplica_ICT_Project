@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        #mainDisplay{text-align: center;}
+        #logo{width: 255px;}
+        div {display: block;}
+        a{color: white;}
+        .navbar{width: 100%;
+                margin: auto;
+                background-color: black;
+                color: aliceblue;
+                text-align: center;}
+        .navbar li{display: inline;
+           padding-inline: 25px;
+           text-align: center;}
+        .navbar li:hover{background-color: rgb(209, 86, 86);}
+        .gallery-container {
+            width: 1000px;
+            margin: auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+        .gallery-container img {
+            width: 100%;
+            height: 200px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        body{
+            font-family: 'Montserrat';
+        }
+        .navbar{
+            font-family: 'Montserrat';
+            font-size: 17px;
+        }
+        h1 { text-align: center; margin-bottom: 20px; }
+        @font-face{src: url("https://fonts.googleapis.com"); font-family: 'Montserrat', sans-serif; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+</head>
+<body>
+     <div class="navbar">
+        <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./gallery.html">Images</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+        </ul>
+    </div>
+    <div id="mainDisplay">
+        <img id="logo" src="./logo.png">
+    </div>
+    <section class="gallery-section">
+        <h2 style="text-align: center; margin: 20px 0;">News Gallery</h2>
+        <div class="gallery-container">
+            <img src="./gallery1.jpeg" alt="Gallery Image 1">
+            <img src="./gallery2.jpeg" alt="Gallery Image 2">
+            <img src="./gallery3.jpeg" alt="Gallery Image 3">
+            <img src="./gallery4.jpeg" alt="Gallery Image 4">
+            <img src="./gallery5.jpeg" alt="Gallery Image 5">
+            <img src="./gallery6.jpeg" alt="Gallery Image 6">
+        </div>
+    </section>
+</body>
+</html>
